@@ -74,7 +74,7 @@ wheels = [
 
 [[package]]
 name = "browser-use"
-version = "1.0.8"
+version = "1.0.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "browser-harness" },
@@ -88,9 +88,9 @@ dependencies = [
     { name = "python-dotenv" },
     { name = "uuid7" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ed/b1/f2b0bd689d656fe116347e7aabda4e89addb0c683c2d464a9793a7ac9721/browser_use-1.0.8.tar.gz", hash = "sha256:a3843cc083fb5764a4f10dc838ff1841cbe9076dd26e49aa3276ac016ff4d319", size = 272016, upload-time = "2026-11-22T03:44:54.65Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b5/3d/0c64916ba58247175c47390324e4692d42f9ed3b2bf39ca3c9bf96224a44/browser_use-1.0.9.tar.gz", hash = "sha256:5de98c00579d48b0d626502908de01e29a785bce176a570d33c13934483a0074", size = 285743, upload-time = "2026-11-26T23:16:51.685Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/64/92/679a90e5fec12250cfa70e6e14fc0f5410d59b67e4819cd39cc3a8c1f062/browser_use-1.0.8-py3-none-any.whl", hash = "sha256:87d70b39cd57f8115743d3fc81cf36e190848e753ef40de88ceb16256569dadb", size = 300909, upload-time = "2026-11-22T03:44:53.401Z" },
+    { url = "https://files.pythonhosted.org/packages/d7/72/224a3dba907073e34d53a3a864624916cf5b823c54324ec9c48a38a2c2db/browser_use-1.0.9-py3-none-any.whl", hash = "sha256:1f0ed29cb3640257e3aca98d3d317b939f948b42e1a21f79b1b631f6131c9c18", size = 307019, upload-time = "2026-11-26T23:16:49.804Z" },
 ]
 
 [[package]]
@@ -114,7 +114,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "browser-use", extras = ["video"], specifier = "==1.0.8" },
+    { name = "browser-use", extras = ["video"], specifier = "==1.0.9" },
     { name = "mcp", specifier = ">=2.1.1,<3" },
     { name = "pytest", marker = "extra == 'test'", specifier = ">=8.0,<10" },
 ]
